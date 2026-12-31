@@ -41,16 +41,22 @@ the Trust-Hub Obfuscation Benchmark. Both are public and are not redistributed h
 
 ## Citation
 
+The [citation file](CITATION.cff) points to the [published article](https://doi.org/10.1145/3786598). For a reproduction, also record the commit used, the circuit sources and the graph representation. See [third-party notices](THIRD_PARTY_NOTICES.md).
+
 ```bibtex
 @article{he2026twins,
   title   = {Twins: Hardware Similarity Evaluation Framework Using Graph Neural Network},
   author  = {He, Yiran and Shen, Haihua and Jiang, Zirui and Li, Shan and Ji, Xiao and Li, Huawei},
-  journal = {ACM Transactions on Design Automation of Electronic Systems (TODAES)},
-  year    = {2026}
+  journal = {ACM Transactions on Design Automation of Electronic Systems},
+  year    = {2026},
+  volume  = {31},
+  number  = {3},
+  pages   = {1--25},
+  doi     = {10.1145/3786598}
 }
 ```
 
 ## Licence
 
 MIT. The graph-construction layer derives from
-[HW2VEC](https://github.com/louisccc/hw2vec); its copyright notice is kept in `LICENSE`.
+[HW2VEC](https://github.com/AICPS/hw2vec); its copyright notice is kept in `LICENSE`.

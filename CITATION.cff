@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the Twins article below. For reproducibility, also record the software revision and the source of the circuits."
+type: software
+title: "Twins: Hardware Similarity Evaluation Framework Using Graph Neural Network"
+authors:
+  - name: "Twins contributors"
+repository-code: "https://github.com/docluka77/Twins"
+license: MIT
+keywords:
+  - hardware similarity
+  - netlist graph
+  - graph neural networks
+  - metric learning
+preferred-citation:
+  type: article
+  title: "Twins: Hardware Similarity Evaluation Framework Using Graph Neural Network"
+  authors:
+    - family-names: He
+      given-names: Yiran
+    - family-names: Shen
+      given-names: Haihua
+    - family-names: Jiang
+      given-names: Zirui
+    - family-names: Li
+      given-names: Shan
+    - family-names: Ji
+      given-names: Xiao
+    - family-names: Li
+      given-names: Huawei
+  journal: "ACM Transactions on Design Automation of Electronic Systems"
+  year: 2026
+  volume: 31
+  issue: 3
+  start: 1
+  end: 25
+  doi: "10.1145/3786598"
+  url: "https://doi.org/10.1145/3786598"
